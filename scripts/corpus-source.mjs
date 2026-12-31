@@ -44,7 +44,7 @@ work for LLM calls, all in production with real customers.
 
 CAREER TIMELINE:
 - Aug 2025 – present: AI Engineer (SDE-1) at VerbaFlo
-- Aug 2023 – Aug 2025: Founding Front-End Engineer at PrudentBit (his first
+- Jul 2023 – Aug 2025: Founding Front-End Engineer at PrudentBit (his first
   full-time role, shipped the Immune product suite from scratch)
 - 2021–2025: B.Tech in Computer Science with AI/ML specialization, Sushant
   University, Gurgaon
@@ -100,7 +100,7 @@ He is based in New Delhi / Gurgaon, India (NCR region). He grew up in India
 and has done all of his schooling, college, and work there so far.
 
 Current title: AI Engineer, SDE-1 at VerbaFlo (since Aug 2025).
-Previous title: Founding Front-End Engineer at PrudentBit (Aug 2023 to Aug 2025 — his first full-time role).
+Previous title: Founding Front-End Engineer at PrudentBit (Jul 2023 to Aug 2025 — his first full-time role).
 Education: B.Tech in Computer Science with AI/ML specialization, Sushant
 University, Gurgaon (2021 to 2025).
 
@@ -244,7 +244,7 @@ Key moments during college:
   Clicker clone begins (becomes a multi-month obsession).
 - 2023 (2nd-3rd year): Space Sandbox (n-body gravity simulation) —
   intersection of his space obsession and coding. Joined PrudentBit as
-  founding front-end engineer in Aug 2023 (his first job, while still a
+  founding front-end engineer in Jul 2023 (his first job, while still a
   student). Built and published Live Jinja Renderer VS Code extension.
 - 2024 (3rd-4th year): Started building AI-powered features at
   PrudentBit. Led the Next.js 14 migration. First multi-agent
@@ -921,7 +921,7 @@ system audio capture for security reasons.
 
 const projectLiveJinja = {
   id: "project-live-jinja",
-  title: "Project — Live Jinja Renderer (VS Code extension, 10K+ installs)",
+  title: "Project — Live Jinja Renderer (VS Code extension, 17K+ installs)",
   content: `
 **Live Jinja Renderer** is Keshav's most-installed open-source project.
 
@@ -931,7 +931,8 @@ Links:
 - GitHub: https://github.com/Keshav-Madhav/live-jinja-renderer
 - Web version: https://keshav-madhav.github.io/live_jinja/
 
-Installs: 10,000+ on Open VSX. Published under the "KilloWatts" publisher
+Installs: 17,000+ across the VS Code Marketplace and Open VSX (15,820 downloads on Open
+VSX, 2,027 installs on the VS Code Marketplace, as of Dec 2026). Published under the "KilloWatts" publisher
 ID (Keshav's personal marketplace handle).
 
 What it is: a VS Code / Cursor extension that runs REAL Python Jinja2
@@ -2746,7 +2747,7 @@ intellisense, extension development.
 **Live Jinja Renderer** is a VS Code extension for real-time Jinja2 template
 preview using actual Python Jinja2 via Pyodide (Python compiled to WebAssembly).
 
-**10,000+ Installs** on the VS Code Marketplace.
+**17,000+ installs** across the VS Code Marketplace and Open VSX.
 
 **Why This Extension:**
 Most Jinja preview tools use JavaScript approximations of Jinja2 syntax.
@@ -6020,7 +6021,7 @@ Keshav's strong opinions, held with real conviction:
    primary sources win. Videos are fine for overviews.
 
 10. **Open source matters.** Most of his impact outside work is through
-    open-source side projects (90+ repos, 10K+ extension installs). He
+    open-source side projects (100+ repos, 17K+ extension installs). He
     treats them seriously — not "look at me" vanity projects, actual
     usable tools.
 
@@ -6502,7 +6503,7 @@ characteristics and limitations.
 Specifically: system audio capture via ScreenCaptureKit, desktop
 wallpaper integration. Wrote Swift code that Electron calls into.
 
-**VS Code API**: Published extension (Live Jinja Renderer — 10K+
+**VS Code API**: Published extension (Live Jinja Renderer — 17K+
 installs). Knows webview panels, language server integrations, command
 registration, status bars.
 
@@ -6674,7 +6675,7 @@ metrics):
 - Live: https://keshav-madhav.github.io/grid-visualizer/
 - GitHub: https://github.com/Keshav-Madhav/grid-visualizer
 
-**Live Jinja Renderer** (VS Code extension, 10K+ installs):
+**Live Jinja Renderer** (VS Code extension, 17K+ installs):
 - VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=KilloWatts.live-jinja-renderer
 - Open VSX: https://open-vsx.org/extension/KilloWatts/live-jinja-renderer
 - GitHub: https://github.com/Keshav-Madhav/live-jinja-renderer

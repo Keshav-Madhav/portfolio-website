@@ -67,7 +67,7 @@ Keshav Madhav is an AI engineer at VerbaFlo (${profile.location.split(",")[0]}, 
 agentic stack: orchestrators, retrieval pipelines over property/PMS data,
 LLM tracing harnesses, and the developer-facing tooling that makes the
 whole thing debuggable. Before VerbaFlo he was the founding front-end at
-PrudentBit (joined Aug 2023, his first full-time role), where he shipped
+PrudentBit (joined Jul 2023, his first full-time role), where he shipped
 the entire Immunefiles web app from scratch and migrated it to Next.js 14.
 
 He's the kind of engineer who treats developer-experience as a first-class
@@ -646,7 +646,7 @@ function buildQuickFacts(): string {
 
 Name: ${profile.name}
 Role: ${profile.role} @ ${profile.company} (Aug 2025 – present)
-Previous: Founding Front-End @ PrudentBit (Aug 2023 – Aug 2025)
+Previous: Founding Front-End @ PrudentBit (Jul 2023 – Aug 2025)
 Education: ${education.degree}, ${education.school} (${education.period})
 Location: ${profile.location}
 Email: ${profile.email}  (preferred for hiring)
@@ -722,7 +722,7 @@ Current (Aug 2025 – present): AI Engineer, SDE-1 at VerbaFlo
 - Building production AI runtimes: multi-agent orchestrators, retrieval pipelines, text-to-SQL
 - Internal tooling: Copilot, Conversation Simulation harness, MCP Debugger, Tracing UI
 
-Previous (Aug 2023 – Aug 2025): Founding Front-End Engineer at PrudentBit
+Previous (Jul 2023 – Aug 2025): Founding Front-End Engineer at PrudentBit
 - Shipped the Immune product suite from scratch (3 SaaS products)
 - Led Next.js 14 migration: 5× faster page loads
 - Built real-time dashboards with 50+ concurrent user support

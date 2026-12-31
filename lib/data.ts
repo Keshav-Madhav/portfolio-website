@@ -54,6 +54,7 @@ export const profile = {
   resume: "/Keshav_Madhav_Resume.pdf",
   github: "https://github.com/Keshav-Madhav",
   linkedin: "https://www.linkedin.com/in/keshav-madhav/",
+  youtube: "https://www.youtube.com/@killowattts",
   twitter: "",
   tagline:
     "Building the infrastructure behind production AI: orchestration, retrieval, observability, and developer tooling.",
@@ -65,13 +66,13 @@ export const profile = {
       "At VerbaFlo, I designed and built core pieces of the AI stack: a multi-agent orchestrator with parallel tool-calling, retrieval doing hybrid search over ~4M vector chunks for 70+ client portfolios, text-to-SQL across MongoDB and Postgres, and a company-wide MCP debugger I built and maintain — the team runs it daily.",
     past: "Before that, I was the founding front-end engineer at PrudentBit, where I built the Immune product suite from scratch. End-to-end encrypted storage and sharing, plus a Next.js 14 migration that cut load times in half.",
     sideProjects:
-      "Outside work I ship developer tooling and simulations people actually use: a VS Code extension for live Jinja2 rendering (10K+ installs), an N-body gravity sandbox that pushes 21k bodies, and a Cookie Clicker remake that got out of hand — 90+ public repos in all.",
+      "Outside work I ship developer tooling and simulations people actually use: a VS Code extension for live Jinja2 rendering (17K+ installs), an N-body gravity sandbox that pushes 21k bodies, and a Cookie Clicker remake that got out of hand — 100+ public repos in all.",
     philosophy:
       "If you can't see what a pipeline did, you can't fix it. Most of my time goes into tracing, replay, and eval harnesses — the unglamorous infrastructure that makes LLM systems debuggable.",
   },
   stats: [
     { label: "LLM cost reduction", value: "73%" },
-    { label: "Extension installs", value: "10K+" },
+    { label: "Extension installs", value: "17K+" },
     { label: "Traces replayed per sweep", value: "20K" },
     { label: "LOC debugged via MCP", value: "500K+" },
   ],
@@ -81,7 +82,7 @@ export const profile = {
     { label: "Retrieval scale", value: "4M chunks", detail: "from 20K+ docs across 70+ client portfolios" },
     { label: "Root-cause accuracy", value: "95%", detail: "on internally benchmarked debugging tickets" },
     { label: "Platform footprint", value: "170K LOC", detail: "LLM engineering platform, 236 API endpoints" },
-    { label: "OSS reach", value: "10K+", detail: "installs of Live Jinja Renderer" },
+    { label: "OSS reach", value: "17K+", detail: "installs of Live Jinja Renderer" },
   ],
   capabilities: [
     {
@@ -110,7 +111,7 @@ export const profile = {
     },
   ],
   githubStats: {
-    repos: 98,
+    repos: 107,
     joinedYear: 2022,
     followers: 8,
   },
@@ -254,7 +255,7 @@ export const experience = [
     company: "PrudentBit",
     companyUrl: "https://prudentbit.com/",
     role: "Founding Front-End Engineer",
-    period: "Aug 2023 to Aug 2025",
+    period: "Jul 2023 to Aug 2025",
     location: "Noida, IN (hybrid)",
     summary:
       "Employee #1 on front-end. Built the full Immune product suite from scratch.",
@@ -319,11 +320,11 @@ export const projects = [
     title: "Live Jinja Renderer",
     kind: "Open Source · VS Code Extension",
     description:
-      "A VS Code extension that runs real Python Jinja2 templates via Pyodide (WASM Python). JSON/YAML/TOML variable binding, IntelliSense for 50+ filters, hover docs. 10K+ installs.",
+      "A VS Code extension that runs real Python Jinja2 templates via Pyodide (WASM Python). JSON/YAML/TOML variable binding, IntelliSense for 50+ filters, hover docs. 17K+ installs across the VS Code Marketplace and Open VSX.",
     stack: ["TypeScript", "VS Code API", "Pyodide", "Jinja2"],
     accent: "amber",
     featured: true,
-    stat: { label: "Installs on Open VSX", value: "10K+" },
+    stat: { label: "Installs, Marketplace + Open VSX", value: "17K+" },
     image: null,
     gallery: [],
     links: [

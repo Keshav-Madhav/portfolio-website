@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Github, Linkedin, Mail, Youtube } from "lucide-react";
 import { profile } from "@/lib/data";
 
 export default function Footer() {
@@ -34,6 +34,9 @@ export default function Footer() {
             </FootLink>
             <FootLink href={profile.linkedin} label="LinkedIn">
               <Linkedin className="h-4 w-4" />
+            </FootLink>
+            <FootLink href={profile.youtube} label="YouTube">
+              <Youtube className="h-4 w-4" />
             </FootLink>
             <FootLink href={`mailto:${profile.email}`} label="Email">
               <Mail className="h-4 w-4" />
